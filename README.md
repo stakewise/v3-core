@@ -31,7 +31,7 @@ Modular smart contracts that manage staked assets:
 ### MEV Management
 
 - **OwnMevEscrow**: Accumulates MEV for individual vaults
-- **SharedMevEscrow**: Collects and distributes MEV rewards accross multiple vaults
+- **SharedMevEscrow**: Collects and distributes MEV rewards across multiple vaults
 
 ### Auxiliary Components
 
